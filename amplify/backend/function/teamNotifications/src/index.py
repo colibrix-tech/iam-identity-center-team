@@ -107,6 +107,7 @@ def send_slack_notifications(
         return
 
     parsed_date = parser.parse(request_start_time)
+    formatted_date = parsed_date.strftime("%B %d, %Y at %I:%M %p %Z")
 
     for recipient in recipients:
         try:
